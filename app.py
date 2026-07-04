@@ -17,7 +17,7 @@ st.set_page_config(
 # ══════════════════════════════════════════════════════
 #  KONFIGURATION — hier deinen Webhook eintragen
 # ══════════════════════════════════════════════════════
-MAKE_WEBHOOK_URL = "DEIN_MAKE_WEBHOOK_URL_HIER"  # später ersetzen
+MAKE_WEBHOOK_URL = "https://hook.eu1.make.com/qi6xr0902ffemvx0ayte1pvez7g96je9"  # später ersetzen
 GROQ_API_KEY     = "DEIN_GROQ_KEY"               # oder aus Sidebar
 
 # ══════════════════════════════════════════════════════
